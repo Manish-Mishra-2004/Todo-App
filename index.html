@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+
+<body>
+    <div class="mainContainer">
+        <h1>Save you task here !!!</h1>
+
+        <div class="inputContainer">
+            <input type="text" id="taskInput" placeholder="Enter your task..!!">
+            <button class="addBtn">Add</button>
+        </div>
+
+        <div class="todoContainer">
+            <!-- <div class="todo">
+                <p>This is first task</p>
+                <div>
+                    <button>Edit</button>
+                    <button>Delete</button>
+                </div>
+            </div>
+            <hr> -->
+
+        </div>
+    </div>
+
+    <div id="loader" class="loader hidden">
+        <div class="loaderContent">
+            <lottie-player src="https://assets2.lottiefiles.com/packages/lf20_usmfx6bp.json" background="transparent"
+                speed="1" style="width: 120px; height: 120px;" loop autoplay>
+            </lottie-player>
+            <p>Loading...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
